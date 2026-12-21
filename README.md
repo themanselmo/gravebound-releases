@@ -30,6 +30,16 @@ Click **Host online** to get a room code, and share it. Everyone else clicks **J
 | G | Interact (shops, doors, wells) |
 | Esc | Pause (solo only) |
 
+### Spellslinger (pick your hero on the menu)
+
+| Key | Action |
+|---|---|
+| Left click (hold) | Ember Bolt |
+| Right click | Ruin |
+| E | Rain of Fire (aim, then E or left click to drop; right click cancels) |
+| Q | Frost Nova |
+| F | Siphon Life |
+
 ## Credits
 
 Character models, animations and props are by [Kay Lousberg (KayKit)](https://kaylousberg.com), CC0.

@@ -15,7 +15,7 @@ All versions: [Releases](https://github.com/themanselmo/gravebound-releases/rele
 
 ## Play together online
 
-You start in a small hall. Press **Esc** for the menu, then click **Host online** to get a room code, and share it. Everyone else presses **Esc**, clicks **Join**, types the code and connects. No firewall or router setup. The host starts the run from the lobby, and you can only join before it starts. Everyone needs the same version.
+You start in a small hall. Press **Esc** for the menu, then click **Host online** to get a room code, and share it. Everyone else presses **Esc**, clicks **Join**, types the code and connects. No firewall or router setup. The host starts the run from the lobby, and new players can only join before it starts. If you lose the connection, join again within 3 minutes with the same code and the same name. Everyone needs the same version.
 
 ## Controls
 
@@ -29,6 +29,7 @@ You start in a small hall. Press **Esc** for the menu, then click **Host online*
 | E / Q / F | Grasp / Desecrate / Reap |
 | G | Use (shops, doors, wells) |
 | Tab (hold) | Your build |
+| Middle click | Ping (online) |
 | Esc | Pause (solo only) |
 
 ### Spellslinger (pick your hero on the menu)

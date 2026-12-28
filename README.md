@@ -1,6 +1,6 @@
 # Gravebound
 
-A third-person action roguelite. Fight through two acts of rooms, pick an upgrade after every fight, and take down the boss at the end of each act. Play solo, or online with friends.
+A third-person action roguelite. Fight through three acts of rooms, pick an upgrade after every fight, and take down the boss at the end of each act. Three heroes. Play solo, or online with up to three friends.
 
 This is an early test build.
 
@@ -15,7 +15,7 @@ All versions: [Releases](https://github.com/themanselmo/gravebound-releases/rele
 
 ## Play together online
 
-Click **Host online** to get a room code, and share it. Everyone else clicks **Join**, types the code and connects. No firewall or router setup. The host starts the run from the lobby, and you can only join before it starts. Everyone needs the same version.
+You start in a small hall. Press **Esc** for the menu, then click **Host online** to get a room code, and share it. Everyone else presses **Esc**, clicks **Join**, types the code and connects. No firewall or router setup. The host starts the run from the lobby, and you can only join before it starts. Everyone needs the same version.
 
 ## Controls
 
@@ -27,7 +27,8 @@ Click **Host online** to get a room code, and share it. Everyone else clicks **J
 | Left click | Cleave |
 | Right click | Bolt |
 | E / Q / F | Grasp / Desecrate / Reap |
-| G | Interact (shops, doors, wells) |
+| G | Use (shops, doors, wells) |
+| Tab (hold) | Your build |
 | Esc | Pause (solo only) |
 
 ### Spellslinger (pick your hero on the menu)
@@ -39,6 +40,18 @@ Click **Host online** to get a room code, and share it. Everyone else clicks **J
 | E | Rain of Fire (aim, then E or left click to drop; right click cancels) |
 | Q | Frost Nova |
 | F | Siphon Life |
+
+### Werewolf
+
+| Key | Action |
+|---|---|
+| Left click | Claws |
+| Right click | Pounce |
+| E | Rend |
+| Q | Howl |
+| F | Moonrage |
+
+A controller works too, and every key can be changed in the settings.
 
 ## Credits
 
